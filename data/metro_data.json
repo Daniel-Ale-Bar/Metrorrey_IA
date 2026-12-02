@@ -1,0 +1,407 @@
+{
+  "0": {
+    "nombre": "Talleres",
+    "coordx": -100.3684972849323,
+    "coordy": -25.75920766841313,
+    "linea": [1],
+    "conexiones": [1],
+    "transbordo": null,
+    "accesible": true
+  },
+  "1": {
+    "nombre": "San Bernabé",
+    "coordx": -100.36173464536239,
+    "coordy": -25.748414149620384,
+    "linea": [1],
+    "conexiones": [0, 2],
+    "transbordo": null,
+    "accesible": true
+  },
+  "2": {
+    "nombre": "Unidad modelo",
+    "coordx": -100.35507599764078,
+    "coordy": -25.741795865475495,
+    "linea": [1],
+    "conexiones": [1, 3],
+    "transbordo": null,
+    "accesible": false
+  },
+  "3": {
+    "nombre": "Aztlán",
+    "coordx": -100.3473030211281,
+    "coordy": -25.732129847536783,
+    "linea": [1],
+    "conexiones": [2, 4,43],
+    "transbordo": null,
+    "accesible": false
+  },
+  "4": {
+    "nombre": "Penitenciaria",
+    "coordx": -100.34252108681154,
+    "coordy": -25.723290865559953,
+    "linea": [1],
+    "conexiones": [3, 5],
+    "transbordo": null,
+    "accesible": false
+  },
+  "5": {
+    "nombre": "Alfonso reyes",
+    "coordx": -100.342489777481,
+    "coordy": -25.715537973043034,
+    "linea": [1],
+    "conexiones": [4, 6],
+    "transbordo": null,
+    "accesible": false
+  },
+  "6": {
+    "nombre": "Mitras",
+    "coordx": -100.34254418996353,
+    "coordy": -25.706042047360956,
+    "linea": [1],
+    "conexiones": [5, 7,38],
+    "transbordo": null,
+    "accesible": false
+  },
+  "7": {
+    "nombre": "Simón Bolívar",
+    "coordx": -100.34318502604809,
+    "coordy": -25.698778573285065,
+    "linea": [1],
+    "conexiones": [6, 8],
+    "transbordo": null,
+    "accesible": false
+  },
+  "8": {
+    "nombre": "Hospital",
+    "coordx": -100.3441312173111,
+    "coordy": -25.691964871769695,
+    "linea": [1],
+    "conexiones": [7, 9],
+    "transbordo": null,
+    "accesible": false
+  },
+  "9": {
+    "nombre": "Edison",
+    "coordx": -100.33364961944044,
+    "coordy": -25.68687923643394,
+    "linea": [1],
+    "conexiones": [8, 10],
+    "transbordo": null,
+    "accesible": false
+  },
+  "10": {
+    "nombre": "Central",
+    "coordx": -100.3244096525929,
+    "coordy": -25.687117592688864,
+    "linea": [1],
+    "conexiones": [9, 11],
+    "transbordo": null,
+    "accesible": false
+  },
+  "11": {
+    "nombre": "Cuauhtémoc",
+    "coordx": -100.31690752870117,
+    "coordy": -25.68612163348053,
+    "linea": [1, 2],
+    "conexiones": [10, 12, 26, 27],
+    "transbordo": 3,
+    "accesible": true
+  },
+  "12": {
+    "nombre": "Del Golfo",
+    "coordx": -100.30666051665936,
+    "coordy": -25.68511898863241,
+    "linea": [1],
+    "conexiones": [11, 13],
+    "transbordo": null,
+    "accesible": false
+  },
+  "13": {
+    "nombre": "Félix U. Gómez",
+    "coordx": -100.29683484715589,
+    "coordy": -25.684165681021526,
+    "linea": [1, 3],
+    "conexiones": [12, 14, 35, 36],
+    "transbordo": 2,
+    "accesible": true
+  },
+  "14": {
+    "nombre": "Parque Fundidora",
+    "coordx": -100.28809185280267,
+    "coordy": -25.683807313162806,
+    "linea": [1],
+    "conexiones": [13, 15],
+    "transbordo": null,
+    "accesible": false
+  },
+  "15": {
+    "nombre": "Y Griega",
+    "coordx": -100.27944518678046,
+    "coordy": -25.6834249788065,
+    "linea": [1],
+    "conexiones": [14, 16],
+    "transbordo": null,
+    "accesible": false
+  },
+  "16": {
+    "nombre": "Eloy Cavazos",
+    "coordx": -100.26422251874989,
+    "coordy": -25.680101641900436,
+    "linea": [1],
+    "conexiones": [15, 17],
+    "transbordo": null,
+    "accesible": true
+  },
+  "17": {
+    "nombre": "Lerdo de Tejada",
+    "coordx": -100.25219298353755,
+    "coordy": -25.679850165713283,
+    "linea": [1],
+    "conexiones": [16, 18],
+    "transbordo": null,
+    "accesible": false
+  },
+  "18": {
+    "nombre": "Exposición",
+    "coordx": -100.24544734039857,
+    "coordy": -25.679475270494997,
+    "linea": [1],
+    "conexiones": [17],
+    "transbordo": null,
+    "accesible": false
+  },
+  "19": {
+    "nombre": "Sendero",
+    "coordx": -100.292918507178,
+    "coordy": -25.768587268252162,
+    "linea": [2],
+    "conexiones": [20],
+    "transbordo": null,
+    "accesible": true
+  },
+  "20": {
+    "nombre": "Santiago Tapia",
+    "coordx": -100.29564668397242,
+    "coordy": -25.759412977750515,
+    "linea": [2],
+    "conexiones": [19, 21],
+    "transbordo": null,
+    "accesible": true
+  },
+  "21": {
+    "nombre": "San Nicolás",
+    "coordx": -100.29807315656161,
+    "coordy": -25.752663031835464,
+    "linea": [2],
+    "conexiones": [20, 22,44],
+    "transbordo": null,
+    "accesible": true
+  },
+  "22": {
+    "nombre": "Anáhuac",
+    "coordx": -100.30257658216685,
+    "coordy": -25.739943033008924,
+    "linea": [2],
+    "conexiones": [21, 23],
+    "transbordo": null,
+    "accesible": true
+  },
+  "23": {
+    "nombre": "Universidad",
+    "coordx": -100.30818651042325,
+    "coordy": -25.724493593477465,
+    "linea": [2],
+    "conexiones": [22, 24,41],
+    "transbordo": null,
+    "accesible": true
+  },
+  "24": {
+    "nombre": "Niños héroes",
+    "coordx": -100.31087159406162,
+    "coordy": -25.71707658623808,
+    "linea": [2],
+    "conexiones": [23, 25],
+    "transbordo": null,
+    "accesible": true
+  },
+  "25": {
+    "nombre": "Regina",
+    "coordx": -100.31409792882792,
+    "coordy": -25.70784121224232,
+    "linea": [2],
+    "conexiones": [24, 26,39],
+    "transbordo": null,
+    "accesible": true
+  },
+  "26": {
+    "nombre": "General Anaya",
+    "coordx": -100.31696802245587,
+    "coordy": -25.696794158087766,
+    "linea": [2],
+    "conexiones": [25, 11],
+    "transbordo": null,
+    "accesible": false
+  },
+  "27": {
+    "nombre": "Alameda",
+    "coordx": -100.31831691004798,
+    "coordy": -25.67701871237366,
+    "linea": [2],
+    "conexiones": [11, 28],
+    "transbordo": null,
+    "accesible": false
+  },
+  "28": {
+    "nombre": "Fundadores",
+    "coordx": -100.31880086026193,
+    "coordy": -25.672251139779984,
+    "linea": [2],
+    "conexiones": [27, 29],
+    "transbordo": null,
+    "accesible": true
+  },
+  "29": {
+    "nombre": "Padre Mier",
+    "coordx": -100.3155228558308,
+    "coordy": -25.668626094981356,
+    "linea": [2],
+    "conexiones": [28, 30],
+    "transbordo": null,
+    "accesible": true
+  },
+  "30": {
+    "nombre": "General I. Zaragoza",
+    "coordx": -100.31026758024268,
+    "coordy": -25.66773583183388,
+    "linea": [2, 3],
+    "conexiones": [29, 37],
+    "transbordo": 0,
+    "accesible": true
+  },
+  "31": {
+    "nombre": "Hospital metropolitano",
+    "coordx": -100.2733552445236,
+    "coordy": -25.713925387344798,
+    "linea": [3],
+    "conexiones": [32,42],
+    "transbordo": null,
+    "accesible": true
+  },
+  "32": {
+    "nombre": "Los ángeles",
+    "coordx": -100.28317306250182,
+    "coordy": -25.70716563139218,
+    "linea": [3],
+    "conexiones": [31, 33],
+    "transbordo": null,
+    "accesible": true
+  },
+  "33": {
+    "nombre": "Ruiz cortines",
+    "coordx": -100.28867064647862,
+    "coordy": -25.703255183607876,
+    "linea": [3],
+    "conexiones": [32, 34,40],
+    "transbordo": null,
+    "accesible": true
+  },
+  "34": {
+    "nombre": "Col. moderna",
+    "coordx": -100.2929178888017,
+    "coordy": -25.700264028374775,
+    "linea": [3],
+    "conexiones": [33, 35],
+    "transbordo": null,
+    "accesible": true
+  },
+  "35": {
+    "nombre": "Metalúrgicos",
+    "coordx": -100.29616071862888,
+    "coordy": -25.689995624509226,
+    "linea": [3],
+    "conexiones": [34, 13],
+    "transbordo": null,
+    "accesible": true
+  },
+  "36": {
+    "nombre": "Colonia obrera",
+    "coordx": -100.2976683217557,
+    "coordy": -25.67837798705087,
+    "linea": [3],
+    "conexiones": [13, 37],
+    "transbordo": null,
+    "accesible": true
+  },
+  "37": {
+    "nombre": "Santa Lucía",
+    "coordx": -100.29890020793886,
+    "coordy": -25.67053195793449,
+    "linea": [3],
+    "conexiones": [36, 30],
+    "transbordo": null,
+    "accesible": true
+  },
+  "38": {
+    "nombre": "Bus mitras",
+    "coordx": -100.34254418996353,
+    "coordy": -25.706042047360956,
+    "linea":[4],
+    "conexiones":[6,39],
+    "transbordo": 2,
+    "accesible": true
+  },
+  "39": {
+    "nombre": "Bus regina",
+    "coordx": -100.31409792882792,
+    "coordy": -25.70784121224232,
+    "linea":[4],
+    "conexiones":[25,38,40],
+    "transbordo": 2,
+    "accesible": true
+  },
+  "40": {
+    "nombre": "Bus ruiz cortines",
+    "coordx": -100.28867064647862,
+    "coordy": -25.703255183607876,
+    "linea":[4],
+    "conexiones":[39,33],
+    "transbordo": 2,
+    "accesible": true
+  },
+  "41": {
+    "nombre": "Bus universidad",
+    "coordx": -100.30818651042325,
+    "coordy": -25.724493593477465,
+    "linea":[4],
+    "conexiones":[23,42],
+    "transbordo": 3,
+    "accesible": true
+  },
+  "42": {
+    "nombre": "Bus hospital metropolitano",
+    "coordx": -100.2733552445236,
+    "coordy": -25.713925387344798,
+    "linea":[4],
+    "conexiones":[31,41],
+    "transbordo": 2,
+    "accesible": true
+  },
+  "43": {
+    "nombre": "Bus aztlan",
+    "coordx": -100.3473030211281,
+    "coordy": -25.732129847536783,
+    "linea":[4],
+    "conexiones":[3,44],
+    "transbordo": 1,
+    "accesible": true
+  },
+  "44": {
+    "nombre": "Bus san nicolas",
+    "coordx": -100.29807315656161,
+    "coordy": -25.752663031835464,
+    "linea":[4],
+    "conexiones":[21,43],
+    "transbordo": 2,
+    "accesible": true
+  }
+}
